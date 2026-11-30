@@ -14,10 +14,10 @@
     *{box-sizing:border-box} body{margin:0;background:linear-gradient(145deg,#0a1222,#0d1b31 55%,#101b31);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
     button,input,select{font:inherit} button{cursor:pointer} .wrap{max-width:1440px;margin:auto;padding:22px}
     header{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#5aa6ff,#67decf);color:#071528;font-weight:900;font-size:20px;box-shadow:0 8px 26px #3c8fd344}.brand h1{font-size:23px;margin:0;letter-spacing:-.5px}.brand p{margin:3px 0 0;color:var(--muted);font-size:12px}.header-right{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:12px}.pill{border:1px solid var(--line);background:#14233a;padding:7px 10px;border-radius:999px;white-space:nowrap}
-    .layout{display:grid;grid-template-columns:minmax(330px,390px) minmax(0,1fr);gap:18px;align-items:stretch}.panel{background:linear-gradient(160deg,rgba(20,35,58,.97),rgba(15,28,48,.97));border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow)}.controls{padding:18px;display:flex;flex-direction:column;gap:16px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:9px}.section-title h2,.section-title h3{margin:0;font-size:15px}.step{font-size:10px;color:var(--blue);font-weight:800;letter-spacing:.7px}.mode-switch{display:grid;grid-template-columns:1fr 1fr;gap:7px;background:#0c1729;padding:5px;border:1px solid var(--line);border-radius:13px}.mode-switch button{border:0;border-radius:9px;padding:10px;background:transparent;color:var(--muted);font-weight:700}.mode-switch button.active{background:#24466f;color:white;box-shadow:inset 0 0 0 1px #4e8ed4}
+    .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,380px);gap:18px;align-items:stretch}.panel{background:linear-gradient(160deg,rgba(20,35,58,.97),rgba(15,28,48,.97));border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow)}.controls{padding:18px;display:flex;flex-direction:column;gap:16px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:9px}.section-title h2,.section-title h3{margin:0;font-size:15px}.step{font-size:10px;color:var(--blue);font-weight:800;letter-spacing:.7px}.mode-switch{display:grid;grid-template-columns:1fr 1fr;gap:7px;background:#0c1729;padding:5px;border:1px solid var(--line);border-radius:13px}.mode-switch button{border:0;border-radius:9px;padding:10px;background:transparent;color:var(--muted);font-weight:700}.mode-switch button.active{background:#24466f;color:white;box-shadow:inset 0 0 0 1px #4e8ed4}
     .field{display:flex;flex-direction:column;gap:6px;margin:9px 0}.field label{font-size:12px;color:#c7d5e8;font-weight:650}.field input,.field select{width:100%;min-width:0;border:1px solid #304562;background:#0b1729;color:var(--text);border-radius:10px;padding:11px 12px;outline:none}.field input:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #6ca8ff20}.field input::placeholder{color:#657894}.hint{color:var(--muted);font-size:11px;line-height:1.55}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1;min-width:0}.btn{border:1px solid #3a5a81;background:#1b385a;color:#eaf3ff;border-radius:10px;padding:10px 12px;font-weight:700;font-size:12px}.btn:hover{filter:brightness(1.12)}.btn.primary{background:linear-gradient(110deg,#367ed0,#287b8b);border-color:#4e9ed3}.btn.ghost{background:#101d31;border-color:var(--line);color:#c5d4e8}.btn:disabled{opacity:.48;cursor:not-allowed}.divider{height:1px;background:var(--line)}
-    .target-list{display:grid;gap:7px}.target-btn{display:flex;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);background:#0c182a;color:var(--text);border-radius:11px;padding:10px}.target-btn.active{border-color:var(--blue);background:#183251;box-shadow:0 0 0 2px #6ca8ff18}.target-dot{width:10px;height:10px;flex:0 0 10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px #63dfd020}.target-dot.takeoff{background:var(--orange);box-shadow:0 0 0 4px #ffbd6920}.target-dot.hover{background:#b69aff;box-shadow:0 0 0 4px #b69aff20}.target-btn strong{display:block;font-size:12px}.target-btn small{display:block;color:var(--muted);font-size:10px;margin-top:2px}.coordinate{font-size:11px;color:#c0d2e9;background:#0b1729;border:1px solid var(--line);border-radius:9px;padding:9px;line-height:1.55;word-break:break-all}.status{border:1px solid #715b35;background:#382d1d;color:#ffd596;border-radius:11px;padding:11px;font-size:11px;line-height:1.55}.status.info{border-color:#31577d;background:#152b43;color:#b9dcff}.status.good{border-color:#28634f;background:#123629;color:#a8f1cf}.status.bad{border-color:#734343;background:#3a2024;color:#ffc1c1}.map-panel{overflow:hidden;display:flex;flex-direction:column;min-height:690px}.map-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 17px;border-bottom:1px solid var(--line)}.map-head h2{font-size:15px;margin:0}.map-head p{font-size:11px;color:var(--muted);margin:4px 0 0}.map-actions{display:flex;gap:7px;flex-wrap:wrap}.map-actions .btn{padding:8px 10px}.map-search{display:flex;gap:8px;padding:11px 14px;background:#0d192c;border-bottom:1px solid var(--line)}.map-search input{flex:1;min-width:0;border:1px solid #304562;background:#091426;color:var(--text);border-radius:9px;padding:10px 12px}.map-search button{flex:0 0 auto}.map-container{height:470px;min-height:380px;background:#dce5eb;position:relative}.map-instruction{position:absolute;z-index:500;left:12px;top:12px;max-width:290px;background:#101d31eF;color:#eaf3ff;border:1px solid #456182;border-radius:10px;padding:9px 11px;font-size:11px;pointer-events:none;box-shadow:0 5px 20px #0003}.map-legend{display:flex;gap:12px;flex-wrap:wrap;padding:11px 15px;color:var(--muted);font-size:10px;border-bottom:1px solid var(--line)}.legend-item{display:flex;align-items:center;gap:6px}.legend-dot{width:8px;height:8px;border-radius:50%;background:var(--cyan)}.legend-dot.orange{background:var(--orange)}.legend-dot.purple{background:#b69aff}.map-foot{padding:13px 16px;color:var(--muted);font-size:11px;line-height:1.6}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.result-card{background:#0b1729;border:1px solid var(--line);border-radius:12px;padding:11px}.result-card span{display:block;color:var(--muted);font-size:10px}.result-card strong{display:block;margin-top:5px;font-size:13px}.result-card small{display:block;color:#8194af;font-size:10px;margin-top:4px}.subpanel{background:#0d192c;border:1px solid var(--line);border-radius:12px;padding:12px}.subpanel h3{font-size:12px;margin:0 0 8px}.checkbox-line{display:flex;align-items:center;gap:8px;font-size:12px;color:#dbe8f8}.checkbox-line input{accent-color:#6ca8ff;width:16px;height:16px}.hidden{display:none!important}.footer{color:#7387a4;text-align:center;font-size:10px;padding:18px 0 4px}.leaflet-control-attribution{font-size:9px!important}
-    @media(max-width:900px){.layout{grid-template-columns:1fr}.map-panel{min-height:0;grid-row:1}.map-container{height:53vh;min-height:360px}.controls{grid-row:2}.wrap{padding:13px}header{margin-bottom:13px}.header-right .pill:first-child{display:none}}
+    .target-list{display:grid;gap:7px}.target-btn{display:flex;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);background:#0c182a;color:var(--text);border-radius:11px;padding:10px}.target-btn.active{border-color:var(--blue);background:#183251;box-shadow:0 0 0 2px #6ca8ff18}.target-dot{width:10px;height:10px;flex:0 0 10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px #63dfd020}.target-dot.takeoff{background:var(--orange);box-shadow:0 0 0 4px #ffbd6920}.target-dot.hover{background:#b69aff;box-shadow:0 0 0 4px #b69aff20}.target-btn strong{display:block;font-size:12px}.target-btn small{display:block;color:var(--muted);font-size:10px;margin-top:2px}.coordinate{font-size:11px;color:#c0d2e9;background:#0b1729;border:1px solid var(--line);border-radius:9px;padding:9px;line-height:1.55;word-break:break-all}.status{border:1px solid #715b35;background:#382d1d;color:#ffd596;border-radius:11px;padding:11px;font-size:11px;line-height:1.55}.status.info{border-color:#31577d;background:#152b43;color:#b9dcff}.status.good{border-color:#28634f;background:#123629;color:#a8f1cf}.status.bad{border-color:#734343;background:#3a2024;color:#ffc1c1}.map-panel{overflow:hidden;display:flex;flex-direction:column;min-height:690px}.map-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 17px;border-bottom:1px solid var(--line)}.map-head h2{font-size:15px;margin:0}.map-head p{font-size:11px;color:var(--muted);margin:4px 0 0}.map-actions{display:flex;gap:7px;flex-wrap:wrap}.map-actions .btn{padding:8px 10px}.map-search{display:flex;gap:8px;padding:11px 14px;background:#0d192c;border-bottom:1px solid var(--line)}.map-search input{flex:1;min-width:0;border:1px solid #304562;background:#091426;color:var(--text);border-radius:9px;padding:10px 12px}.map-search button{flex:0 0 auto}.search-results{padding:10px 14px;background:#0d192c;border-bottom:1px solid var(--line);display:grid;gap:7px}.search-results-title{font-size:11px;color:var(--muted);margin:0 0 2px}.search-result{width:100%;text-align:left;border:1px solid var(--line);background:#101d31;color:var(--text);border-radius:9px;padding:9px 10px}.search-result strong{display:block;font-size:11px;margin-bottom:3px}.search-result span{display:block;font-size:10px;color:var(--muted);line-height:1.4}.search-result:hover{border-color:var(--blue);background:#183251}.coordinate-actions{display:flex;gap:8px;margin-top:8px}.coordinate-actions .btn{flex:1}.point-state{font-size:10px;color:var(--muted);margin-top:7px;line-height:1.5}.map-container{height:470px;min-height:470px;flex:1;background:#dce5eb;position:relative}.map-instruction{position:absolute;z-index:500;left:12px;top:12px;max-width:290px;background:#101d31eF;color:#eaf3ff;border:1px solid #456182;border-radius:10px;padding:9px 11px;font-size:11px;pointer-events:none;box-shadow:0 5px 20px #0003}.map-legend{display:flex;gap:12px;flex-wrap:wrap;padding:11px 15px;color:var(--muted);font-size:10px;border-bottom:1px solid var(--line)}.legend-item{display:flex;align-items:center;gap:6px}.legend-dot{width:8px;height:8px;border-radius:50%;background:var(--cyan)}.legend-dot.orange{background:var(--orange)}.legend-dot.purple{background:#b69aff}.map-foot{padding:13px 16px;color:var(--muted);font-size:11px;line-height:1.6}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.result-card{background:#0b1729;border:1px solid var(--line);border-radius:12px;padding:11px}.result-card span{display:block;color:var(--muted);font-size:10px}.result-card strong{display:block;margin-top:5px;font-size:13px}.result-card small{display:block;color:#8194af;font-size:10px;margin-top:4px}.subpanel{background:#0d192c;border:1px solid var(--line);border-radius:12px;padding:12px}.subpanel h3{font-size:12px;margin:0 0 8px}.checkbox-line{display:flex;align-items:center;gap:8px;font-size:12px;color:#dbe8f8}.checkbox-line input{accent-color:#6ca8ff;width:16px;height:16px}.route-results,.schedule-results{display:grid;gap:7px;margin-top:8px}.route-choice{width:100%;text-align:left;border:1px solid var(--line);background:#0c182a;color:var(--text);border-radius:10px;padding:10px}.route-choice:hover{border-color:var(--blue);background:#183251}.route-choice strong{display:block;font-size:12px}.route-choice small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.schedule-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:#0b1729;font-size:11px}.schedule-row small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.source-tag{display:inline-block;border:1px solid #42658c;border-radius:999px;padding:3px 7px;font-size:9px;color:#c7e1ff;white-space:nowrap}.source-tag.estimate{border-color:#846337;color:#ffdda6}.vehicle-marker{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#ffe08b;border:2px solid #18263c;color:#18263c;font-size:11px;font-weight:900;box-shadow:0 2px 8px #0006}.vehicle-marker.stale{background:#a9b2c1;color:#253044}.hidden{display:none!important}.footer{color:#7387a4;text-align:center;font-size:10px;padding:18px 0 4px}.leaflet-control-attribution{font-size:9px!important}
+    @media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.map-panel{min-height:0;grid-row:1}.map-container{height:53vh;min-height:360px;flex:none}.controls{grid-row:2}.wrap{padding:13px}header{margin-bottom:13px}.header-right .pill:first-child{display:none}}
     @media(max-width:480px){.brand h1{font-size:20px}.header-right{display:none}.map-head{align-items:flex-start;flex-direction:column}.map-actions{width:100%}.map-actions .btn{flex:1}.map-search{padding:9px}.result-grid{grid-template-columns:1fr 1fr}.controls{padding:14px}}
   </style>
 </head>
@@ -25,20 +25,21 @@
   <div class="wrap">
     <header>
       <div class="brand"><div class="brand-mark">B</div><div><h1>B-Time</h1><p>B-ROUTE Series · 버스 촬영 타이밍 플래너</p></div></div>
-      <div class="header-right"><span class="pill">B-Time 0.3 · Prototype</span><span class="pill">지도 기반 지점 선택</span></div>
+      <div class="header-right"><span class="pill">B-Time 0.5 · Bus API integration layer</span><span class="pill">지도 기반 지점 선택</span></div>
     </header>
 
     <main class="layout">
       <section class="panel map-panel">
-        <div class="map-head"><div><h2>촬영 위치 지도</h2><p>지도에서 원하는 도로 지점을 눌러 위치를 지정해.</p></div><div class="map-actions"><button class="btn ghost" id="locateBtn">현재 위치</button><button class="btn ghost" id="clearBtn">선택 초기화</button></div></div>
-        <form class="map-search" id="searchForm"><input id="searchInput" type="search" placeholder="장소 또는 주소 검색 (예: 회동3교)" autocomplete="off"/><button class="btn primary" type="submit">검색</button></form>
+        <div class="map-head"><div><h2>촬영 위치 지도</h2><p>지도에서 원하는 도로 지점을 눌러 위치를 지정해.</p></div><div class="map-actions"><button class="btn ghost" id="locateBtn" type="button">현재 위치</button><button class="btn ghost" id="clearBtn" type="button">선택 초기화</button></div></div>
+        <form class="map-search" id="searchForm"><input id="searchInput" type="search" aria-label="장소 또는 주소 검색" placeholder="장소 또는 주소 검색 (예: 회동3교)" autocomplete="off"/><button class="btn primary" type="submit">검색</button></form>
+        <div id="searchResults" class="search-results hidden" aria-live="polite"></div>
         <div class="map-container"><div id="map" style="height:100%;width:100%"></div><div class="map-instruction" id="mapInstruction">지도에서 누르면 선택 중인 지점이 지정돼.</div></div>
         <div class="map-legend">
           <span class="legend-item"><i class="legend-dot"></i>버스 통과 지점</span>
           <span class="legend-item"><i class="legend-dot orange"></i>드론 이륙 지점</span>
           <span class="legend-item"><i class="legend-dot purple"></i>드론 대기 지점</span>
         </div>
-        <div class="map-foot" id="mapMessage">지도는 OpenStreetMap 기반 임시 지도야. 실제 버스 위치·도로 교통정보와는 아직 연결되지 않았어.</div>
+        <div class="map-foot" id="mapMessage">지도는 OpenStreetMap 기반이야. 실시간 버스 위치는 B-Time 백엔드 연결 후 표시돼.</div>
       </section>
 
       <aside class="panel controls">
@@ -53,32 +54,37 @@
             <button type="button" class="target-btn active" data-target="pass"><i class="target-dot"></i><span><strong>버스 통과 지점</strong><small>버스가 지나갈 도로 위 위치</small></span></button>
           </div>
           <div class="coordinate" id="coordinateReadout">버스 통과 지점: 아직 선택하지 않았어.</div>
+          <div class="coordinate-actions"><button class="btn ghost" id="copyCoordsBtn" type="button">선택 좌표 복사</button></div>
+          <div class="point-state" id="pointState">지도에서 지점을 선택하거나 장소를 검색해줘.</div>
         </div>
 
         <div>
           <div class="section-title"><h2>버스 정보</h2><span class="step">STEP 03</span></div>
-          <div class="field"><label for="routeInput">노선 번호</label><input id="routeInput" placeholder="예: 3008" maxlength="20" /></div>
-          <div class="field"><label for="directionInput">방향 / 행선지</label><input id="directionInput" placeholder="예: 기장 방면" maxlength="40" /></div>
-          <div class="subpanel"><h3>통과 시각 예측</h3><div class="status info" id="predictionStatus">버스 위치·노선 경로·구간별 교통정보 API가 연결되면 실제 예측을 표시해. 지금은 실제 통과 시각을 계산하지 않아.</div><div class="result-grid" style="margin-top:9px"><div class="result-card"><span>다음 통과 예상</span><strong>API 연결 대기</strong><small>실제 데이터 없음</small></div><div class="result-card"><span>예측 신뢰도</span><strong>산출 불가</strong><small>실시간 자료 미연결</small></div></div><button class="btn ghost" id="moreTimesBtn" type="button" style="width:100%;margin-top:9px" disabled>하루 전체 시간표 더보기 · API 연결 후 사용</button><div class="hint" id="fullDayHint" style="margin-top:8px">배차간격만으로 만든 가짜 시간표는 표시하지 않아.</div></div>
+          <div class="field"><label for="routeInput">노선 번호</label><div class="row"><input id="routeInput" placeholder="예: 3008" maxlength="20" autocomplete="off"/><button class="btn" id="routeSearchBtn" type="button">노선 검색</button></div><div class="hint">부산 노선 번호를 입력하고 서버에서 실제 노선 ID와 기점·종점을 확인해.</div></div>
+          <div id="routeResults" class="route-results hidden" aria-live="polite"></div>
+          <div id="selectedRouteInfo" class="status info">아직 노선을 선택하지 않았어.</div>
+          <div class="field"><label for="directionInput">방향 / 행선지 (선택)</label><input id="directionInput" placeholder="예: 기장 방면" maxlength="40" autocomplete="off" /></div>
+          <div class="subpanel"><div class="section-title"><h3>실시간 버스 위치</h3><button class="btn ghost" id="refreshBusBtn" type="button" disabled>새로고침</button></div><div class="status info" id="liveVehicleStatus">노선 검색 후 서버가 연결되면 실제 차량 위치를 표시해.</div></div>
+          <div class="subpanel"><h3>통과 시각 예측</h3><div class="status info" id="predictionStatus">버스 노선을 선택하고 통과 지점을 지정하면 서버에 예측을 요청해. 실시간 자료가 없으면 실제 예측처럼 표시하지 않아.</div><div class="result-grid" style="margin-top:9px"><div class="result-card"><span>다음 통과 예상</span><strong id="nextPassValue">예측 대기</strong><small id="nextPassMeta">노선·위치 선택 필요</small></div><div class="result-card"><span>예측 신뢰도</span><strong id="confidenceValue">산출 불가</strong><small id="confidenceMeta">자료 미연결</small></div></div><button class="btn ghost" id="moreTimesBtn" type="button" style="width:100%;margin-top:9px" disabled>하루 전체 통과 예상 더보기</button><div id="fullDayResults" class="schedule-results hidden" aria-live="polite"></div><div class="hint" id="fullDayHint" style="margin-top:8px">GPS 기반 예측과 배차간격 기반 추정은 서로 다른 표시로 구분해.</div></div>
         </div>
 
         <div id="airPanel" class="hidden">
           <div class="divider" style="margin:1px 0 14px"></div>
           <div class="section-title"><h2>드론 설정</h2><span class="step">STEP 04</span></div>
-          <div class="field"><label for="droneModel">드론 제조사 / 기체명</label><div class="row"><input id="droneModel" placeholder="예: DJI Mini 4 Pro"/><button class="btn" id="droneLookupBtn" type="button">기체 검색</button></div><div class="hint">기체명만 입력하면 서버가 모델을 검색하고 일반 모드 속도 자료를 확인하는 방식이야.</div></div>
+          <div class="field"><label for="droneModel">드론 제조사 / 기체명</label><div class="row"><input id="droneModel" placeholder="예: DJI Mini 4 Pro" autocomplete="off"/><button class="btn" id="droneLookupBtn" type="button">기체 검색</button></div><div class="hint">기체명만 입력하면 서버가 모델을 검색하고 일반 모드 속도 자료를 확인하는 방식이야.</div></div>
           <label class="checkbox-line"><input id="customDrone" type="checkbox"/> 자체 제작 드론입니다</label>
           <div id="customSpecs" class="hidden">
-            <div class="field"><label for="customSpeed">일반 비행 평균속도 (km/h)</label><input id="customSpeed" type="number" min="1" max="100" step="0.1" placeholder="직접 측정한 평균속도"/></div>
+            <div class="field"><label for="customSpeed">일반 비행 평균속도 (km/h)</label><input id="customSpeed" type="number" min="0.1" max="100" step="0.1" placeholder="직접 측정한 평균속도"/></div>
             <div class="field"><label for="customEndurance">제조사/측정 기준 최대 비행시간 (분)</label><input id="customEndurance" type="number" min="1" max="180" step="1" placeholder="안전 여유를 반영하기 전 기준"/></div>
           </div>
           <div class="status info" id="droneStatus">아직 기체 정보가 확인되지 않았어. 서버 검색 기능은 백엔드 연결 후 작동해.</div>
           <div class="divider" style="margin:14px 0"></div>
           <div class="section-title"><h2>촬영 위치 확인</h2><span class="step">STEP 05</span></div>
           <div class="status" style="margin-top:10px">버스 통과 지점, 드론 이륙 지점, 드론 대기 지점은 STEP 02에서 같은 지도에 각각 지정해. 이륙·대기 장소의 안전성과 비행 가능 공역은 별도로 확인해야 해.</div>
-          <div class="subpanel" style="margin-top:10px"><h3>비행시간 / 배터리 안전</h3><div class="result-grid"><div class="result-card"><span>편도 이동시간 추정</span><strong id="flightTime">산출 대기</strong><small>직선거리 기준의 참고값</small></div><div class="result-card"><span>배터리 판정</span><strong id="batteryState">판정 불가</strong><small>전체 임무시간 계산 전</small></div></div><div class="hint" style="margin-top:9px">현재 계산은 편도 직선거리 기준의 참고값뿐이야. 버스 대기·귀환·바람·하중·착륙 여유를 반영하기 전에는 배터리 안전 판정을 내리지 않아. 버스 통과 예측 범위가 넓으면 지상에서 대기하며 정보를 갱신하는 방식이 우선이야.</div></div>
+          <div class="subpanel" style="margin-top:10px"><h3>비행시간 / 배터리 안전</h3><div class="result-grid"><div class="result-card"><span>편도 이동 최소 추정</span><strong id="flightTime">산출 대기</strong><small id="flightDistanceMeta">기체 속도와 두 지점 필요</small></div><div class="result-card"><span>왕복 이동 최소 추정</span><strong id="roundTripTime">산출 대기</strong><small>직선거리 기준, 대기시간 제외</small></div><div class="result-card"><span>배터리 판정</span><strong id="batteryState">판정 불가</strong><small id="batteryMeta">전체 임무시간 계산 전</small></div></div><div class="hint" style="margin-top:9px">이 값은 직선거리로 계산한 최소 이동시간이야. 실제 비행경로·바람·하중·대기·귀환 여유를 포함한 안전 판정은 아직 아니야. 왕복 이동만으로 표기 비행시간을 넘으면 비행을 권장하지 않아.</div></div>
         </div>
 
-        <div class="hint">현재 버전은 화면·지도·위치 지정 시제품이야. 실시간 버스 예측과 기체 데이터 조회는 검증 가능한 API 서버를 연결해야 실제로 작동해.</div>
+        <div class="hint">B-Time 0.5는 버스 데이터 서버 연결 계층을 포함한 시험 준비 버전이야. API_BASE_URL이 비어 있으면 실제 버스 위치·통과 시각을 만들어 표시하지 않아.</div>
       </aside>
     </main>
     <div class="footer">B-Time · B-ROUTE Series · 지도 자료 © OpenStreetMap contributors · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener" style="color:inherit">지도 오류 신고</a> · <a href="mailto:broute.site.app@gmail.com" style="color:inherit">운영 문의</a></div>
@@ -89,133 +95,794 @@
   <script>
   (() => {
     'use strict';
+
+    const $ = id => document.getElementById(id);
     const APP_CONFIG = window.BTIME_CONFIG || {};
-    const API_BASE_URL = typeof APP_CONFIG.API_BASE_URL === 'string' ? APP_CONFIG.API_BASE_URL.trim() : '';
+    const API_BASE_URL = typeof APP_CONFIG.API_BASE_URL === 'string' ? APP_CONFIG.API_BASE_URL.trim().replace(/\/$/, '') : '';
     const MAP_TILE_URL = typeof APP_CONFIG.MAP_TILE_URL === 'string' && APP_CONFIG.MAP_TILE_URL.trim()
       ? APP_CONFIG.MAP_TILE_URL.trim()
       : 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-    const initial = {lat:35.1796, lng:129.0756};
-    const points = {pass:null,takeoff:null,hover:null};
-    const markers = {pass:null,takeoff:null,hover:null};
-    const names = {pass:'버스 통과 지점',takeoff:'드론 이륙 지점',hover:'드론 대기 지점'};
-    const colors = {pass:'#63dfd0',takeoff:'#ffbd69',hover:'#b69aff'};
-    let activeTarget='pass', mode='ground', droneRecord=null;
-    let lastGeocodeAt=0;
+    const initial = { lat: 35.1796, lng: 129.0756 };
+    const pointTypes = ['pass', 'takeoff', 'hover'];
+    const points = { pass: null, takeoff: null, hover: null };
+    const markers = { pass: null, takeoff: null, hover: null };
+    const names = { pass: '버스 통과 지점', takeoff: '드론 이륙 지점', hover: '드론 대기 지점' };
+    const colors = { pass: '#63dfd0', takeoff: '#ffbd69', hover: '#b69aff' };
+    let activeTarget = 'pass';
+    let mode = 'ground';
+    let droneRecord = null;
+    let droneLookupToken = 0;
+    let droneLookupController = null;
+    let lastGeocodeAt = 0;
+    let geocodeBusy = false;
+    let map = null;
+    let selectedRoute = null;
+    let busRefreshBusy = false;
+    let busRefreshTimer = null;
+    const vehicleMarkers = new Map();
+    const BUS_REFRESH_MS = 30000;
+    const MAX_LIVE_AGE_MS = 5 * 60 * 1000;
 
-    const $ = id => document.getElementById(id);
-    const map = L.map('map',{zoomControl:true}).setView([initial.lat,initial.lng],12);
-    L.tileLayer(MAP_TILE_URL,{
-      maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
-    }).addTo(map);
+    function setMessage(message, kind = 'info') {
+      const el = $('mapMessage');
+      el.textContent = message;
+      el.style.color = kind === 'error' ? '#ffc1c1' : '';
+    }
 
-    function markerIcon(color,label){
-      return L.divIcon({className:'',html:`<div style="width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:${color};border:3px solid #fff;box-shadow:0 2px 9px #0007;display:grid;place-items:center"><span style="transform:rotate(45deg);font-size:10px;font-weight:900;color:#142033">${label}</span></div>`,iconSize:[28,28],iconAnchor:[14,28]});
+    function validCoordinate(lat, lng) {
+      return Number.isFinite(lat) && Number.isFinite(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180;
     }
-    function setPoint(type,latlng){
-      points[type]={lat:latlng.lat,lng:latlng.lng};
-      if(markers[type]) map.removeLayer(markers[type]);
-      const label={pass:'B',takeoff:'이',hover:'대'}[type];
-      markers[type]=L.marker(latlng,{icon:markerIcon(colors[type],label)}).addTo(map).bindTooltip(names[type],{direction:'top',offset:[0,-25]});
-      updateReadout(); updateFlightEstimate();
+
+    function mapReady() {
+      if (map) return true;
+      setMessage('지도를 불러오지 못했어. 인터넷 연결을 확인한 뒤 새로고침해줘.', 'error');
+      return false;
     }
-    function updateReadout(){
-      const items=['pass',...(mode==='air'?['takeoff','hover']:[])];
-      $('coordinateReadout').innerHTML=items.map(k=>{
-        const p=points[k]; return `<div><b>${names[k]}:</b> ${p?`${p.lat.toFixed(6)}, ${p.lng.toFixed(6)}`:'아직 선택하지 않았어.'}</div>`;
-      }).join('');
+
+    if (window.L && typeof window.L.map === 'function') {
+      map = L.map('map', { zoomControl: true }).setView([initial.lat, initial.lng], 12);
+      const tileLayer = L.tileLayer(MAP_TILE_URL, {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+      }).addTo(map);
+      tileLayer.on('tileerror', () => setMessage('일부 지도 타일을 불러오지 못했어. 잠시 후 다시 시도해줘.'));
+      map.on('click', event => {
+        setPoint(activeTarget, event.latlng);
+        $('searchResults').classList.add('hidden');
+        setMessage(`${names[activeTarget]} 위치를 지도에서 지정했어. 좌표: ${event.latlng.lat.toFixed(6)}, ${event.latlng.lng.toFixed(6)}`);
+      });
+      window.addEventListener('resize', () => map && map.invalidateSize());
+    } else {
+      $('map').textContent = '지도 라이브러리를 불러오지 못했어. 인터넷 연결을 확인해줘.';
+      $('map').style.display = 'grid';
+      $('map').style.placeItems = 'center';
+      $('map').style.color = '#172640';
+      setMessage('지도 라이브러리 로딩 실패. 나머지 입력 화면은 볼 수 있지만 지도 기능은 사용할 수 없어.', 'error');
     }
-    function setTarget(type){
-      activeTarget=type;
-      document.querySelectorAll('[data-target]').forEach(b=>b.classList.toggle('active',b.dataset.target===type));
-      $('mapInstruction').textContent=`지도에서 눌러 ${names[type]}을(를) 지정해.`;
+
+    function markerIcon(color, label) {
+      return L.divIcon({
+        className: '',
+        html: `<div style="width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:${color};border:3px solid #fff;box-shadow:0 2px 9px #0007;display:grid;place-items:center"><span style="transform:rotate(45deg);font-size:10px;font-weight:900;color:#142033">${label}</span></div>`,
+        iconSize: [28, 28],
+        iconAnchor: [14, 28]
+      });
     }
-    map.on('click',e=>{
-      setPoint(activeTarget,e.latlng);
-      $('mapMessage').textContent=`${names[activeTarget]} 위치를 저장했어. 좌표는 ${e.latlng.lat.toFixed(6)}, ${e.latlng.lng.toFixed(6)} 이야.`;
-    });
-    document.querySelectorAll('[data-target]').forEach(b=>b.addEventListener('click',()=>setTarget(b.dataset.target)));
-    document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{
-      mode=b.dataset.mode;
-      document.querySelectorAll('[data-mode]').forEach(x=>x.classList.toggle('active',x===b));
-      $('airPanel').classList.toggle('hidden',mode!=='air');
-      $('targetList').querySelectorAll('[data-target="takeoff"],[data-target="hover"]').forEach(x=>x.remove());
-      if(mode==='air'){
-        ['takeoff','hover'].forEach(type=>{
-          const b=document.createElement('button');b.type='button';b.className='target-btn';b.dataset.target=type;
-          b.innerHTML=`<i class="target-dot ${type}"></i><span><strong>${names[type]}</strong><small>${type==='takeoff'?'드론을 안전하게 띄울 위치':'촬영을 위해 접근해 대기할 위치'}</small></span>`;
-          b.addEventListener('click',()=>setTarget(type));$('targetList').appendChild(b);
-        });
-      } else if(activeTarget!=='pass') setTarget('pass');
-      updateReadout();updateFlightEstimate();
-      $('mapInstruction').textContent=`지도에서 눌러 ${names[activeTarget]}을(를) 지정해.`;
-    }));
-    $('clearBtn').addEventListener('click',()=>{
-      Object.keys(points).forEach(k=>{points[k]=null;if(markers[k]){map.removeLayer(markers[k]);markers[k]=null;}});
-      updateReadout();updateFlightEstimate();$('mapMessage').textContent='선택한 지점을 모두 초기화했어.';
-    });
-    $('locateBtn').addEventListener('click',()=>{
-      if(!navigator.geolocation){$('mapMessage').textContent='이 브라우저에서는 위치 기능을 사용할 수 없어.';return;}
-      $('mapMessage').textContent='현재 위치를 확인하고 있어…';
-      navigator.geolocation.getCurrentPosition(pos=>{const ll={lat:pos.coords.latitude,lng:pos.coords.longitude};map.setView(ll,16);setPoint(activeTarget,ll);$('mapMessage').textContent='현재 위치를 선택 지점으로 지정했어.';},err=>{$('mapMessage').textContent='위치를 가져오지 못했어. 브라우저 위치 권한을 확인해줘.';},{enableHighAccuracy:true,timeout:10000});
-    });
-    $('searchForm').addEventListener('submit',async e=>{
-      e.preventDefault();const q=$('searchInput').value.trim();if(!q)return;
-      const now=Date.now();
-      if(now-lastGeocodeAt<1100){$('mapMessage').textContent='장소 검색은 잠시 간격을 두고 다시 시도해줘.';return;}
-      lastGeocodeAt=now;
-      const btn=$('searchForm').querySelector('button[type=submit]');btn.disabled=true;btn.textContent='검색 중';
-      try{
-        const url='https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q='+encodeURIComponent(q);
-        const res=await fetch(url,{headers:{'Accept':'application/json'}});if(!res.ok)throw new Error('검색 요청 실패');
-        const data=await res.json();if(!data.length)throw new Error('검색 결과가 없어.');
-        const lat=Number(data[0].lat),lng=Number(data[0].lon);
-        if(!Number.isFinite(lat)||!Number.isFinite(lng)||lat < -90||lat > 90||lng < -180||lng > 180)throw new Error('검색 결과의 좌표가 올바르지 않아.');
-        const ll={lat,lng};map.setView(ll,17);setPoint(activeTarget,ll);
-        $('mapMessage').textContent=`검색 결과: ${data[0].display_name}`;
-      }catch(err){$('mapMessage').textContent=err.message||'장소 검색에 실패했어.';}
-      finally{btn.disabled=false;btn.textContent='검색';}
-    });
-    $('customDrone').addEventListener('change',e=>{
-      $('customSpecs').classList.toggle('hidden',!e.target.checked);
-      $('droneLookupBtn').disabled=e.target.checked;
-      if(e.target.checked){
-        droneRecord=null;
-        $('droneStatus').textContent='자체 제작 드론 사양을 직접 입력해줘. 입력값의 정확성은 사용자가 확인해야 해.';
-      }else{
-        $('droneStatus').textContent='상용 기체명을 입력하고 서버 검색을 실행해줘.';
+
+    function setPoint(type, latlng) {
+      if (!pointTypes.includes(type) || !validCoordinate(Number(latlng.lat), Number(latlng.lng))) {
+        setMessage('올바르지 않은 좌표라 지점을 저장하지 않았어.', 'error');
+        return;
       }
+      points[type] = { lat: Number(latlng.lat), lng: Number(latlng.lng) };
+      if (map) {
+        if (markers[type]) map.removeLayer(markers[type]);
+        const label = { pass: 'B', takeoff: '이', hover: '대' }[type];
+        markers[type] = L.marker(latlng, { icon: markerIcon(colors[type], label) })
+          .addTo(map).bindTooltip(names[type], { direction: 'top', offset: [0, -25] });
+      }
+      updateReadout();
       updateFlightEstimate();
-    });
-    $('droneLookupBtn').addEventListener('click',async()=>{
-      const model=$('droneModel').value.trim();if(!model){$('droneStatus').textContent='먼저 제조사와 기체명을 입력해줘.';return;}
-      if(!API_BASE_URL){$('droneStatus').textContent='기체 검색 서버가 아직 연결되지 않았어. API 서버를 준비하면 이 입력값으로 모델 검색을 수행하도록 연결할 수 있어.';return;}
-      const btn=$('droneLookupBtn');btn.disabled=true;btn.textContent='조회 중';
-      try{
-        const res=await fetch(API_BASE_URL.replace(/\/$/,'')+'/api/drone/lookup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model_name:model,flight_mode:'normal'})});
-        if(!res.ok)throw new Error(`서버 응답 오류 (${res.status})`);
-        const data=await res.json();
-        const speed=Number(data.average_normal_speed_kmh),endurance=Number(data.max_flight_minutes),sourceUrl=safeUrl(data.source_url);
-        if(!Number.isFinite(speed)||speed<=0||!Number.isFinite(endurance)||endurance<=0||sourceUrl==='#')throw new Error('속도·비행시간·유효한 출처가 모두 확인되지 않아 결과를 사용할 수 없어.');
-        droneRecord={...data,average_normal_speed_kmh:speed,max_flight_minutes:endurance};
-        $('droneStatus').innerHTML=`<b>${escapeHtml(data.model_name||model)}</b><br>일반 모드 평균속도: ${speed.toFixed(1)} km/h<br>제조사 표기 최대 비행시간: ${endurance.toFixed(0)}분<br>자료: <a href="${sourceUrl}" target="_blank" rel="noopener" style="color:#9ccaff">${escapeHtml(data.source_name||'출처 열기')}</a><br>신뢰도: ${escapeHtml(data.confidence||'미표시')}<br><small>${escapeHtml(data.note||'제조사 최대속도와 실제 평균속도는 다를 수 있어.')}</small>`;
-        updateFlightEstimate();
-      }catch(err){droneRecord=null;$('droneStatus').textContent=`기체 정보를 확인하지 못했어: ${err.message}`;}
-      finally{btn.disabled=false;btn.textContent='기체 검색';}
-    });
-    function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-    function safeUrl(s){try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:'#';}catch(_){return '#';}}
-    function haversine(a,b){const R=6371,toRad=x=>x*Math.PI/180,dLat=toRad(b.lat-a.lat),dLon=toRad(b.lng-a.lng);const x=Math.sin(dLat/2)**2+Math.cos(toRad(a.lat))*Math.cos(toRad(b.lat))*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(x));}
-    function updateFlightEstimate(){
-      if(mode!=='air')return;
-      const takeoff=points.takeoff,hover=points.hover;
-      const custom=$('customDrone').checked;
-      const speed=custom?Number($('customSpeed').value):(droneRecord?Number(droneRecord.average_normal_speed_kmh):0);
-      const endurance=custom?Number($('customEndurance').value):(droneRecord?Number(droneRecord.max_flight_minutes):0);
-      if(takeoff&&hover&&speed>0){const km=haversine(takeoff,hover);const mins=km/speed*60;$('flightTime').textContent=`약 ${mins.toFixed(1)}분`;$('flightTime').nextElementSibling.textContent=`직선거리 ${km.toFixed(2)} km · 실제 경로와 다를 수 있음`;}else{$('flightTime').textContent='산출 대기';$('flightTime').nextElementSibling.textContent='기체 속도·두 지점 필요';}
-      if(endurance>0){$('batteryState').textContent='판정 불가';$('batteryState').nextElementSibling.textContent='대기·귀환·예비량 계산 미구현';}else{$('batteryState').textContent='자료 대기';$('batteryState').nextElementSibling.textContent='기체 비행시간 자료 필요';}
+      if (type === 'pass' && selectedRoute) $('moreTimesBtn').disabled = false;
+      if (type === 'pass' && selectedRoute) requestPassageEstimate().catch(error => setBusStatus('predictionStatus', `통과 예측 실패: ${error.message}`, 'bad'));
     }
-    ['customSpeed','customEndurance'].forEach(id=>$(id).addEventListener('input',updateFlightEstimate));
+
+    function renderTargetList() {
+      const list = $('targetList');
+      list.replaceChildren();
+      const types = mode === 'air' ? pointTypes : ['pass'];
+      types.forEach(type => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = `target-btn${activeTarget === type ? ' active' : ''}`;
+        button.dataset.target = type;
+        button.setAttribute('aria-pressed', String(activeTarget === type));
+        const dot = document.createElement('i');
+        dot.className = `target-dot${type === 'pass' ? '' : ` ${type}`}`;
+        const text = document.createElement('span');
+        const strong = document.createElement('strong');
+        strong.textContent = names[type];
+        const small = document.createElement('small');
+        small.textContent = type === 'pass' ? '버스가 지나갈 도로 위 위치' : type === 'takeoff' ? '드론을 안전하게 띄울 위치' : '드론이 도착해 촬영을 기다릴 위치';
+        text.append(strong, small);
+        button.append(dot, text);
+        list.append(button);
+      });
+    }
+
+    function setTarget(type) {
+      if (!pointTypes.includes(type) || (mode !== 'air' && type !== 'pass')) return;
+      activeTarget = type;
+      renderTargetList();
+      $('mapInstruction').textContent = `지도에서 눌러 ${names[type]}을(를) 지정해.`;
+    }
+
+    function updateReadout() {
+      const keys = mode === 'air' ? pointTypes : ['pass'];
+      const readout = $('coordinateReadout');
+      readout.replaceChildren();
+      keys.forEach(key => {
+        const line = document.createElement('div');
+        const label = document.createElement('b');
+        label.textContent = `${names[key]}: `;
+        const p = points[key];
+        line.append(label, document.createTextNode(p ? `${p.lat.toFixed(6)}, ${p.lng.toFixed(6)}` : '아직 선택하지 않았어.'));
+        readout.append(line);
+      });
+      const selectedCount = keys.filter(key => points[key]).length;
+      $('pointState').textContent = mode === 'air'
+        ? `촬영 지점 ${selectedCount}/3개 지정됨 · 지도 클릭 전 선택할 지점을 먼저 눌러줘.`
+        : `버스 통과 지점 ${points.pass ? '지정 완료' : '미지정'} · 도로 위 원하는 지점을 선택해줘.`;
+      $('copyCoordsBtn').disabled = selectedCount === 0;
+    }
+
+    $('targetList').addEventListener('click', event => {
+      const button = event.target.closest('[data-target]');
+      if (button) setTarget(button.dataset.target);
+    });
+
+    document.querySelectorAll('[data-mode]').forEach(button => {
+      button.addEventListener('click', () => {
+        mode = button.dataset.mode;
+        if (mode === 'ground') activeTarget = 'pass';
+        document.querySelectorAll('[data-mode]').forEach(item => {
+          item.classList.toggle('active', item === button);
+          item.setAttribute('aria-pressed', String(item === button));
+        });
+        $('airPanel').classList.toggle('hidden', mode !== 'air');
+        renderTargetList();
+        updateReadout();
+        updateFlightEstimate();
+        $('mapInstruction').textContent = `지도에서 눌러 ${names[activeTarget]}을(를) 지정해.`;
+        if (map) setTimeout(() => map.invalidateSize(), 80);
+      });
+    });
+
+    $('clearBtn').addEventListener('click', () => {
+      pointTypes.forEach(key => {
+        points[key] = null;
+        if (map && markers[key]) map.removeLayer(markers[key]);
+        markers[key] = null;
+      });
+      activeTarget = 'pass';
+      renderTargetList();
+      updateReadout();
+      updateFlightEstimate();
+      $('searchResults').classList.add('hidden');
+      $('moreTimesBtn').disabled = true;
+      $('fullDayResults').classList.add('hidden');
+      $('nextPassValue').textContent = '예측 대기';
+      $('nextPassMeta').textContent = '통과 지점 미지정';
+      $('confidenceValue').textContent = '산출 불가';
+      $('confidenceMeta').textContent = '위치 정보 없음';
+      setMessage('선택한 지점을 모두 초기화했어.');
+      $('mapInstruction').textContent = '지도에서 눌러 버스 통과 지점을 지정해.';
+    });
+
+    $('locateBtn').addEventListener('click', () => {
+      if (!navigator.geolocation) {
+        setMessage('이 브라우저에서는 현재 위치 기능을 사용할 수 없어.', 'error');
+        return;
+      }
+      const button = $('locateBtn');
+      button.disabled = true;
+      button.textContent = '위치 확인 중';
+      setMessage('현재 위치를 확인하고 있어…');
+      navigator.geolocation.getCurrentPosition(position => {
+        const ll = { lat: position.coords.latitude, lng: position.coords.longitude };
+        if (!validCoordinate(ll.lat, ll.lng)) {
+          setMessage('브라우저에서 올바르지 않은 위치 좌표를 받았어.', 'error');
+          return;
+        }
+        if (map) map.setView(ll, 16);
+        setPoint(activeTarget, ll);
+        setMessage(`현재 위치를 ${names[activeTarget]}으로 지정했어.`);
+      }, error => {
+        const message = error.code === 1 ? '위치 권한이 거부됐어. 브라우저 설정에서 위치 권한을 허용해줘.'
+          : error.code === 3 ? '위치 확인 시간이 초과됐어. 다시 시도해줘.'
+          : '현재 위치를 확인하지 못했어. GPS와 인터넷 연결을 확인해줘.';
+        setMessage(message, 'error');
+      }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 15000 });
+      setTimeout(() => { button.disabled = false; button.textContent = '현재 위치'; }, 12000);
+    });
+
+    function showSearchResults(results) {
+      const panel = $('searchResults');
+      panel.replaceChildren();
+      const title = document.createElement('p');
+      title.className = 'search-results-title';
+      title.textContent = `${results.length}개 검색 결과 · 정확한 위치를 선택해줘.`;
+      panel.append(title);
+      results.slice(0, 5).forEach(result => {
+        const lat = Number(result.lat);
+        const lng = Number(result.lon);
+        if (!validCoordinate(lat, lng)) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'search-result';
+        const main = document.createElement('strong');
+        main.textContent = result.name || result.display_name?.split(',')[0] || '검색 결과';
+        const detail = document.createElement('span');
+        detail.textContent = result.display_name || `${lat.toFixed(6)}, ${lng.toFixed(6)}`;
+        button.append(main, detail);
+        button.addEventListener('click', () => {
+          const ll = { lat, lng };
+          if (map) map.setView(ll, 17);
+          setPoint(activeTarget, ll);
+          panel.classList.add('hidden');
+          if (map) setTimeout(() => map.invalidateSize(), 60);
+          $('searchInput').value = result.name || result.display_name?.split(',')[0] || '';
+          setMessage(`검색 결과에서 ${names[activeTarget]} 위치를 지정했어.`);
+        });
+        panel.append(button);
+      });
+      if (panel.querySelectorAll('.search-result').length === 0) {
+        const empty = document.createElement('p');
+        empty.className = 'search-results-title';
+        empty.textContent = '사용할 수 있는 좌표 결과가 없어.';
+        panel.append(empty);
+      }
+      panel.classList.remove('hidden');
+      if (map) setTimeout(() => map.invalidateSize(), 60);
+    }
+
+    $('searchForm').addEventListener('submit', async event => {
+      event.preventDefault();
+      const query = $('searchInput').value.trim();
+      if (!query) {
+        setMessage('검색할 장소나 주소를 입력해줘.', 'error');
+        $('searchInput').focus();
+        return;
+      }
+      const now = Date.now();
+      if (geocodeBusy) return;
+      if (now - lastGeocodeAt < 1100) {
+        setMessage('장소 검색은 1초 이상 간격을 두고 다시 시도해줘.');
+        return;
+      }
+      if (!mapReady()) return;
+      geocodeBusy = true;
+      lastGeocodeAt = now;
+      const button = $('searchForm').querySelector('button[type="submit"]');
+      button.disabled = true;
+      button.textContent = '검색 중';
+      $('searchResults').classList.add('hidden');
+      setMessage('장소를 검색하고 있어…');
+      try {
+        const url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&q=' + encodeURIComponent(query);
+        const response = await fetch(url, { headers: { Accept: 'application/json' } });
+        if (!response.ok) throw new Error(response.status === 429 ? '검색 요청이 많아 잠시 제한됐어. 조금 뒤 다시 시도해줘.' : `장소 검색 요청 오류 (${response.status})`);
+        const data = await response.json();
+        if (!Array.isArray(data) || data.length === 0) throw new Error('검색 결과가 없어. 장소명을 조금 더 구체적으로 입력해줘.');
+        showSearchResults(data);
+        setMessage('검색 결과 중 정확한 위치를 선택해줘.');
+      } catch (error) {
+        setMessage(error.message || '장소 검색에 실패했어. 잠시 뒤 다시 시도해줘.', 'error');
+      } finally {
+        geocodeBusy = false;
+        button.disabled = false;
+        button.textContent = '검색';
+      }
+    });
+
+    $('copyCoordsBtn').addEventListener('click', async () => {
+      const keys = mode === 'air' ? pointTypes : ['pass'];
+      const text = keys.filter(key => points[key]).map(key => `${names[key]}: ${points[key].lat.toFixed(6)}, ${points[key].lng.toFixed(6)}`).join('\n');
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        setMessage('선택한 좌표를 클립보드에 복사했어.');
+      } catch (_) {
+        setMessage('좌표 복사 권한이 없어. 좌표를 길게 눌러 직접 복사해줘.', 'error');
+      }
+    });
+
+    function apiUrl(path, query = null) {
+      if (!API_BASE_URL) throw new Error('B-Time 서버 주소가 아직 설정되지 않았어.');
+      let base;
+      try { base = new URL(API_BASE_URL); } catch (_) { throw new Error('config.js의 API_BASE_URL 주소를 확인해줘.'); }
+      if (base.protocol !== 'https:' && !(base.protocol === 'http:' && ['localhost', '127.0.0.1'].includes(base.hostname))) {
+        throw new Error('API 서버 주소는 HTTPS여야 해.');
+      }
+      const url = new URL(path.replace(/^\/+/, ''), base.href.replace(/\/$/, '') + '/');
+      if (query) Object.entries(query).forEach(([key, value]) => {
+        if (value !== undefined && value !== null && value !== '') url.searchParams.set(key, String(value));
+      });
+      return url;
+    }
+
+    async function apiRequest(path, options = {}) {
+      const url = apiUrl(path, options.query || null);
+      const headers = { Accept: 'application/json', ...(options.headers || {}) };
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 12000);
+      try {
+        const response = await fetch(url.href, { ...options, headers, signal: controller.signal });
+        if (!response.ok) {
+          let detail = '';
+          try { const body = await response.json(); detail = body.message || body.error || ''; } catch (_) {}
+          throw new Error(detail || `서버 응답 오류 (${response.status})`);
+        }
+        const data = await response.json();
+        if (!data || typeof data !== 'object') throw new Error('서버가 올바른 JSON 데이터를 보내지 않았어.');
+        return data;
+      } catch (error) {
+        if (error.name === 'AbortError') throw new Error('서버 응답이 12초 안에 도착하지 않았어.');
+        throw error;
+      } finally {
+        clearTimeout(timeoutId);
+      }
+    }
+
+    function setBusStatus(id, message, kind = 'info') {
+      const el = $(id);
+      el.className = `status ${kind}`;
+      el.textContent = message;
+    }
+
+    function clearVehicleMarkers() {
+      vehicleMarkers.forEach(marker => { if (map && map.hasLayer(marker)) map.removeLayer(marker); });
+      vehicleMarkers.clear();
+    }
+
+    function validIsoDate(value) {
+      if (typeof value !== 'string') return null;
+      const time = Date.parse(value);
+      return Number.isFinite(time) ? time : null;
+    }
+
+    function renderRouteCandidates(items) {
+      const panel = $('routeResults');
+      panel.replaceChildren();
+      const valid = items.filter(item => item && item.route_id !== undefined && item.route_id !== null && String(item.route_id).trim() && String(item.route_number || '').trim());
+      if (!valid.length) {
+        panel.textContent = '검색된 노선이 없어. 번호를 확인해줘.';
+        panel.classList.remove('hidden');
+        return;
+      }
+      valid.slice(0, 12).forEach(item => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'route-choice';
+        const title = document.createElement('strong');
+        title.textContent = `${item.route_number}번 · ${item.startpoint || '기점 정보 없음'} → ${item.endpoint || '종점 정보 없음'}`;
+        const meta = document.createElement('small');
+        const headway = Number(item.headway_minutes);
+        meta.textContent = `${item.route_type || '노선'}${Number.isFinite(headway) && headway > 0 ? ` · 배차간격 참고 ${headway}분` : ''} · ID ${String(item.route_id)}`;
+        button.append(title, meta);
+        button.addEventListener('click', () => selectBusRoute(item));
+        panel.append(button);
+      });
+      panel.classList.remove('hidden');
+    }
+
+    async function searchBusRoutes() {
+      const query = $('routeInput').value.trim();
+      if (!query) {
+        setBusStatus('selectedRouteInfo', '검색할 노선 번호를 입력해줘.', 'bad');
+        $('routeInput').focus();
+        return;
+      }
+      const button = $('routeSearchBtn');
+      button.disabled = true;
+      button.textContent = '검색 중';
+      $('routeResults').classList.add('hidden');
+      setBusStatus('selectedRouteInfo', `${query}번 노선을 서버에서 검색하고 있어…`);
+      try {
+        const data = await apiRequest('/api/bus/routes', { query: { query, city: 'busan' } });
+        if (!Array.isArray(data.items)) throw new Error('노선 검색 응답에 items 배열이 없어.');
+        renderRouteCandidates(data.items);
+        setBusStatus('selectedRouteInfo', `${data.items.length}개 검색 결과를 확인했어. 운행 방향과 기점·종점을 보고 선택해줘.`, 'good');
+      } catch (error) {
+        setBusStatus('selectedRouteInfo', `노선 검색 실패: ${error.message}`, 'bad');
+        if (!API_BASE_URL) setBusStatus('liveVehicleStatus', '서버 주소가 설정되지 않아 실제 차량 위치를 불러올 수 없어.');
+      } finally {
+        button.disabled = false;
+        button.textContent = '노선 검색';
+      }
+    }
+
+    function selectBusRoute(route) {
+      selectedRoute = {
+        route_id: String(route.route_id),
+        route_number: String(route.route_number),
+        startpoint: String(route.startpoint || ''),
+        endpoint: String(route.endpoint || ''),
+        headway_minutes: Number(route.headway_minutes) > 0 ? Number(route.headway_minutes) : null
+      };
+      $('routeInput').value = selectedRoute.route_number;
+      $('routeResults').classList.add('hidden');
+      $('selectedRouteInfo').textContent = `${selectedRoute.route_number}번 노선 선택됨 · ${selectedRoute.startpoint || '기점 미상'} → ${selectedRoute.endpoint || '종점 미상'} · 실제 노선 ID ${selectedRoute.route_id}`;
+      $('selectedRouteInfo').className = 'status good';
+      $('refreshBusBtn').disabled = false;
+      $('moreTimesBtn').disabled = !points.pass;
+      clearVehicleMarkers();
+      stopBusAutoRefresh();
+      refreshBusData();
+      startBusAutoRefresh();
+    }
+
+    function renderBusVehicles(vehicles) {
+      clearVehicleMarkers();
+      const now = Date.now();
+      const valid = vehicles.filter(vehicle => {
+        const lat = Number(vehicle.lat);
+        const lng = Number(vehicle.lng);
+        return validCoordinate(lat, lng) && (vehicle.vehicle_id || vehicle.car_number);
+      });
+      if (!map || !window.L) return { count: valid.length, freshCount: valid.filter(v => {
+        const t = validIsoDate(v.observed_at); return t && now - t <= MAX_LIVE_AGE_MS && t <= now + 60000;
+      }).length };
+      valid.forEach(vehicle => {
+        const lat = Number(vehicle.lat);
+        const lng = Number(vehicle.lng);
+        const observedAt = validIsoDate(vehicle.observed_at);
+        const stale = !observedAt || now - observedAt > MAX_LIVE_AGE_MS || observedAt > now + 60000;
+        const marker = L.marker([lat, lng], {
+          icon: L.divIcon({ className: '', html: `<div class="vehicle-marker${stale ? ' stale' : ''}">B</div>`, iconSize: [24,24], iconAnchor: [12,12] })
+        });
+        marker.bindTooltip(`${vehicle.route_number || selectedRoute.route_number}번 · ${vehicle.car_number || vehicle.vehicle_id}${stale ? ' · 오래된 위치' : ''}`);
+        if (map) marker.addTo(map);
+        vehicleMarkers.set(String(vehicle.vehicle_id || vehicle.car_number), marker);
+      });
+      return { count: valid.length, freshCount: valid.filter(v => {
+        const t = validIsoDate(v.observed_at); return t && now - t <= MAX_LIVE_AGE_MS && t <= now + 60000;
+      }).length };
+    }
+
+    async function requestPassageEstimate() {
+      if (!selectedRoute || !points.pass) {
+        setBusStatus('predictionStatus', '노선을 선택하고 버스 통과 지점을 지도에 지정해줘.');
+        $('moreTimesBtn').disabled = true;
+        return;
+      }
+      const data = await apiRequest('/api/bus/passage-estimate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          route_id: selectedRoute.route_id,
+          route_number: selectedRoute.route_number,
+          direction: $('directionInput').value.trim() || null,
+          target: points.pass,
+          requested_at: new Date().toISOString()
+        })
+      });
+      const prediction = data.prediction;
+      if (!prediction || !['gps_prediction', 'historical_estimate', 'headway_estimate'].includes(prediction.type)) {
+        throw new Error('예측 응답에 허용된 prediction.type이 없어.');
+      }
+      const start = validIsoDate(prediction.pass_start);
+      const end = validIsoDate(prediction.pass_end);
+      const generated = validIsoDate(prediction.generated_at);
+      if (!start || !end || end < start || !generated) throw new Error('통과 예상 시간 또는 생성 시각 형식이 올바르지 않아.');
+      const typeLabels = {
+        gps_prediction: '실시간 GPS 기반 예측',
+        historical_estimate: '과거 구간속도 기반 추정',
+        headway_estimate: '배차간격 기반 참고 추정'
+      };
+      const confidence = ['high', 'medium', 'low'].includes(prediction.confidence) ? prediction.confidence : 'low';
+      const confidenceLabel = { high: '높음', medium: '보통', low: '낮음' }[confidence];
+      const stale = Date.now() - generated > MAX_LIVE_AGE_MS || generated > Date.now() + 60000;
+      const timeText = `${new Date(start).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',hour12:false})}–${new Date(end).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',hour12:false})}`;
+      $('nextPassValue').textContent = stale ? '자료 갱신 필요' : timeText;
+      $('nextPassMeta').textContent = `${typeLabels[prediction.type]} · ${new Date(generated).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false})} 기준`;
+      $('confidenceValue').textContent = stale ? '오래된 자료' : confidenceLabel;
+      $('confidenceMeta').textContent = prediction.source_summary || '서버 예측 결과';
+      setBusStatus('predictionStatus', stale ? '예측 자료가 5분 이상 오래됐어. 새로고침한 뒤 다시 확인해줘.' : `${typeLabels[prediction.type]} 결과야. 실제 통과 시각은 교통상황에 따라 달라질 수 있어.`, stale ? 'bad' : (prediction.type === 'gps_prediction' ? 'good' : 'info'));
+      $('moreTimesBtn').disabled = false;
+      $('fullDayHint').textContent = '통과 시각은 범위로 표시하며, 추정 방식과 자료 시각을 함께 제공해.';
+    }
+
+    async function refreshBusData(options = {}) {
+      if (!selectedRoute || busRefreshBusy) return;
+      if (!API_BASE_URL) {
+        setBusStatus('liveVehicleStatus', '서버 주소가 설정되지 않았어. config.js에 API_BASE_URL을 설정해야 해.');
+        return;
+      }
+      busRefreshBusy = true;
+      const button = $('refreshBusBtn');
+      if (button) { button.disabled = true; if (!options.silent) button.textContent = '갱신 중'; }
+      try {
+        const data = await apiRequest(`/api/bus/routes/${encodeURIComponent(selectedRoute.route_id)}/live`);
+        if (!Array.isArray(data.vehicles)) throw new Error('실시간 응답에 vehicles 배열이 없어.');
+        const stats = renderBusVehicles(data.vehicles);
+        const generated = validIsoDate(data.generated_at);
+        const stale = !generated || Date.now() - generated > MAX_LIVE_AGE_MS;
+        const stamp = generated ? new Date(generated).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}) : '시각 미상';
+        setBusStatus('liveVehicleStatus', `${stale ? '오래된 자료 · ' : ''}차량 ${stats.count}대 확인 · 최신 위치 ${stats.freshCount}대 · 수신 ${stamp}${stats.count === 0 ? ' · 현재 운행 차량이 없거나 위치 자료가 없어.' : ''}`, stale ? 'bad' : 'good');
+        try {
+          await requestPassageEstimate();
+        } catch (predictionError) {
+          setBusStatus('predictionStatus', `통과 예측을 계산하지 못했어: ${predictionError.message}`, 'bad');
+        }
+      } catch (error) {
+        setBusStatus('liveVehicleStatus', `실시간 버스 자료를 불러오지 못했어: ${error.message}`, 'bad');
+        if (!options.silent) setBusStatus('predictionStatus', '실시간 데이터 연결에 실패했어. 잠시 뒤 새로고침해줘.', 'bad');
+      } finally {
+        busRefreshBusy = false;
+        if (button) { button.disabled = !selectedRoute; button.textContent = '새로고침'; }
+      }
+    }
+
+    function stopBusAutoRefresh() {
+      if (busRefreshTimer) clearInterval(busRefreshTimer);
+      busRefreshTimer = null;
+    }
+
+    function startBusAutoRefresh() {
+      stopBusAutoRefresh();
+      busRefreshTimer = setInterval(() => {
+        if (!document.hidden && selectedRoute) refreshBusData({ silent: true });
+      }, BUS_REFRESH_MS);
+    }
+
+    async function loadPassageTimetable() {
+      if (!selectedRoute || !points.pass) return;
+      const button = $('moreTimesBtn');
+      button.disabled = true;
+      button.textContent = '시간표 불러오는 중';
+      const panel = $('fullDayResults');
+      panel.classList.remove('hidden');
+      panel.textContent = '서버에서 오늘의 통과 예상 자료를 확인하고 있어…';
+      try {
+        const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Seoul' });
+        const data = await apiRequest('/api/bus/passage-timetable', {
+          query: { route_id: selectedRoute.route_id, lat: points.pass.lat, lng: points.pass.lng, date: today, direction: $('directionInput').value.trim() }
+        });
+        if (!Array.isArray(data.items)) throw new Error('시간표 응답에 items 배열이 없어.');
+        panel.replaceChildren();
+        if (!data.items.length) {
+          panel.textContent = '오늘 표시할 통과 예상 자료가 없어. 배차간격만으로 실제 시간표를 만들어 표시하지 않아.';
+          return;
+        }
+        data.items.slice(0, 80).forEach(item => {
+          const start = validIsoDate(item.pass_start);
+          const end = validIsoDate(item.pass_end);
+          if (!start || !end || end < start || !['gps_prediction','historical_estimate','headway_estimate'].includes(item.type)) return;
+          const row = document.createElement('div');
+          row.className = 'schedule-row';
+          const info = document.createElement('div');
+          const time = document.createElement('strong');
+          time.textContent = `${new Date(start).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',hour12:false})}–${new Date(end).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',hour12:false})}`;
+          const meta = document.createElement('small');
+          meta.textContent = item.source_summary || '자료 설명 없음';
+          info.append(time, meta);
+          const tag = document.createElement('span');
+          tag.className = `source-tag${item.type === 'headway_estimate' ? ' estimate' : ''}`;
+          tag.textContent = item.type === 'gps_prediction' ? 'GPS 예측' : item.type === 'historical_estimate' ? '구간속도 추정' : '배차간격 참고';
+          row.append(info, tag);
+          panel.append(row);
+        });
+        if (!panel.children.length) panel.textContent = '서버 응답에 유효한 시간 범위가 없어.';
+      } catch (error) {
+        panel.textContent = `시간표를 불러오지 못했어: ${error.message}`;
+      } finally {
+        button.disabled = !(selectedRoute && points.pass);
+        button.textContent = '하루 전체 통과 예상 더보기';
+      }
+    }
+
+    $('routeSearchBtn').addEventListener('click', searchBusRoutes);
+    $('routeInput').addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); searchBusRoutes(); } });
+    $('routeInput').addEventListener('input', () => {
+      if (selectedRoute && $('routeInput').value.trim() !== selectedRoute.route_number) {
+        selectedRoute = null;
+        stopBusAutoRefresh();
+        clearVehicleMarkers();
+        $('refreshBusBtn').disabled = true;
+        $('moreTimesBtn').disabled = true;
+        setBusStatus('selectedRouteInfo', '노선 번호가 바뀌었어. 다시 검색해줘.');
+        setBusStatus('liveVehicleStatus', '노선을 다시 선택하면 차량 위치를 불러올 수 있어.');
+      }
+    });
+    $('refreshBusBtn').addEventListener('click', () => refreshBusData());
+    $('directionInput').addEventListener('change', () => {
+      if (selectedRoute && points.pass) requestPassageEstimate().catch(error => setBusStatus('predictionStatus', `통과 예측 실패: ${error.message}`, 'bad'));
+    });
+    $('moreTimesBtn').addEventListener('click', loadPassageTimetable);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && selectedRoute) refreshBusData({ silent: true });
+    });
+
+    function setDroneStatus(message, kind = 'info') {
+      const el = $('droneStatus');
+      el.className = `status ${kind}`;
+      el.textContent = message;
+    }
+
+    function invalidateDroneLookup(message) {
+      droneLookupToken += 1;
+      if (droneLookupController) {
+        droneLookupController.abort();
+        droneLookupController = null;
+      }
+      const button = $('droneLookupBtn');
+      button.disabled = $('customDrone').checked;
+      button.textContent = '기체 검색';
+      droneRecord = null;
+      if (message) setDroneStatus(message);
+      updateFlightEstimate();
+    }
+
+    $('droneModel').addEventListener('input', () => {
+      if (!$('customDrone').checked) invalidateDroneLookup('기체명이 변경됐어. 새 기체명을 검색해야 속도 자료를 사용할 수 있어.');
+    });
+
+    $('customDrone').addEventListener('change', event => {
+      $('customSpecs').classList.toggle('hidden', !event.target.checked);
+      $('droneLookupBtn').disabled = event.target.checked;
+      invalidateDroneLookup(event.target.checked
+        ? '자체 제작 드론 사양을 직접 입력해줘. 측정값이 정확한지 확인하고, 확인되지 않은 값은 입력하지 않는 게 좋아.'
+        : '상용 기체명을 입력하고 서버 검색을 실행해줘.');
+    });
+
+    $('droneLookupBtn').addEventListener('click', async () => {
+      const modelName = $('droneModel').value.trim();
+      if (!modelName) {
+        setDroneStatus('먼저 제조사와 기체명을 입력해줘.', 'bad');
+        $('droneModel').focus();
+        return;
+      }
+      if (!API_BASE_URL) {
+        setDroneStatus('기체 검색 서버가 아직 연결되지 않았어. API_BASE_URL을 서버 주소로 설정하면 검색할 수 있어.');
+        return;
+      }
+      let apiUrl;
+      try {
+        apiUrl = new URL(API_BASE_URL);
+        if (apiUrl.protocol !== 'https:' && !(apiUrl.protocol === 'http:' && ['localhost', '127.0.0.1'].includes(apiUrl.hostname))) {
+          throw new Error('API 주소는 HTTPS여야 해.');
+        }
+      } catch (error) {
+        setDroneStatus(`서버 주소 설정을 확인해줘: ${error.message}`, 'bad');
+        return;
+      }
+      const button = $('droneLookupBtn');
+      const requestToken = ++droneLookupToken;
+      if (droneLookupController) droneLookupController.abort();
+      const controller = new AbortController();
+      droneLookupController = controller;
+      button.disabled = true;
+      button.textContent = '조회 중';
+      setDroneStatus('기체 자료를 서버에서 확인하고 있어…');
+      const timeoutId = setTimeout(() => controller.abort(), 15000);
+      try {
+        const response = await fetch(`${apiUrl.href.replace(/\/$/, '')}/api/drone/lookup`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ model_name: modelName, flight_mode: 'normal' }),
+          signal: controller.signal
+        });
+        if (!response.ok) throw new Error(`서버 응답 오류 (${response.status})`);
+        const data = await response.json();
+        if (requestToken !== droneLookupToken) return;
+        const speed = Number(data.average_normal_speed_kmh);
+        const endurance = Number(data.max_flight_minutes);
+        let sourceUrl;
+        try { sourceUrl = new URL(data.source_url); } catch (_) { sourceUrl = null; }
+        if (!Number.isFinite(speed) || speed <= 0 || speed > 100 || !Number.isFinite(endurance) || endurance <= 0 || endurance > 180 || !sourceUrl || sourceUrl.protocol !== 'https:') {
+          throw new Error('검증된 일반 모드 평균속도·최대 비행시간·HTTPS 출처가 모두 필요해.');
+        }
+        droneRecord = {
+          model_name: String(data.model_name || modelName),
+          average_normal_speed_kmh: speed,
+          max_flight_minutes: endurance,
+          source_name: String(data.source_name || '출처 자료'),
+          source_url: sourceUrl.href,
+          confidence: String(data.confidence || '미표시'),
+          note: String(data.note || '실제 비행시간은 바람·하중·배터리 상태에 따라 달라질 수 있어.')
+        };
+        const el = $('droneStatus');
+        el.className = 'status good';
+        el.replaceChildren();
+        const lines = [
+          `${droneRecord.model_name} 확인 완료`,
+          `일반 모드 평균속도: ${speed.toFixed(1)} km/h`,
+          `제조사/검증 자료상 비행시간: ${endurance.toFixed(0)}분`,
+          `신뢰도: ${droneRecord.confidence}`
+        ];
+        lines.forEach(line => { const p = document.createElement('div'); p.textContent = line; el.append(p); });
+        const source = document.createElement('a');
+        source.href = droneRecord.source_url;
+        source.target = '_blank';
+        source.rel = 'noopener noreferrer';
+        source.textContent = `자료 출처: ${droneRecord.source_name}`;
+        source.style.color = '#9ccaff';
+        el.append(source);
+        const note = document.createElement('small');
+        note.textContent = droneRecord.note;
+        el.append(note);
+        updateFlightEstimate();
+      } catch (error) {
+        if (requestToken !== droneLookupToken) return;
+        droneRecord = null;
+        setDroneStatus(error.name === 'AbortError' ? '서버 응답이 15초 안에 도착하지 않았어. 잠시 뒤 다시 시도해줘.' : `기체 정보를 확인하지 못했어: ${error.message}`, 'bad');
+        updateFlightEstimate();
+      } finally {
+        clearTimeout(timeoutId);
+        if (requestToken === droneLookupToken) {
+          droneLookupController = null;
+          button.disabled = $('customDrone').checked;
+          button.textContent = '기체 검색';
+        }
+      }
+    });
+
+    function haversine(a, b) {
+      const radius = 6371;
+      const toRad = value => value * Math.PI / 180;
+      const dLat = toRad(b.lat - a.lat);
+      const dLng = toRad(b.lng - a.lng);
+      const term = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+      return 2 * radius * Math.asin(Math.sqrt(term));
+    }
+
+    function updateFlightEstimate() {
+      if (mode !== 'air') return;
+      const takeoff = points.takeoff;
+      const hover = points.hover;
+      const custom = $('customDrone').checked;
+      const speed = custom ? Number($('customSpeed').value) : Number(droneRecord?.average_normal_speed_kmh || 0);
+      const endurance = custom ? Number($('customEndurance').value) : Number(droneRecord?.max_flight_minutes || 0);
+      const validSpeed = Number.isFinite(speed) && speed >= 0.1 && speed <= 100;
+      const validEndurance = Number.isFinite(endurance) && endurance >= 1 && endurance <= 180;
+
+      if (takeoff && hover && validSpeed) {
+        const distance = haversine(takeoff, hover);
+        const oneWayMinutes = distance / speed * 60;
+        const roundTripMinutes = oneWayMinutes * 2;
+        $('flightTime').textContent = `약 ${oneWayMinutes.toFixed(1)}분`;
+        $('flightDistanceMeta').textContent = `직선거리 ${distance.toFixed(2)} km · 편도 기준`;
+        $('roundTripTime').textContent = `약 ${roundTripMinutes.toFixed(1)}분`;
+        if (validEndurance && roundTripMinutes >= endurance) {
+          $('batteryState').textContent = '비행 비권장';
+          $('batteryMeta').textContent = '대기 없이 왕복해도 표기 비행시간 이상';
+          $('batteryState').style.color = 'var(--red)';
+        } else if (validEndurance) {
+          $('batteryState').textContent = '최종 판정 보류';
+          $('batteryMeta').textContent = '버스 대기·실제 경로·안전 여유 미반영';
+          $('batteryState').style.color = 'var(--orange)';
+        } else {
+          $('batteryState').textContent = '자료 대기';
+          $('batteryMeta').textContent = '기체의 비행시간 자료 필요';
+          $('batteryState').style.color = '';
+        }
+      } else {
+        $('flightTime').textContent = '산출 대기';
+        $('flightDistanceMeta').textContent = '기체 속도·이륙/대기 지점 필요';
+        $('roundTripTime').textContent = '산출 대기';
+        $('batteryState').textContent = '판정 불가';
+        $('batteryMeta').textContent = '필요한 지점과 기체 자료를 입력해줘';
+        $('batteryState').style.color = '';
+      }
+    }
+
+    ['customSpeed', 'customEndurance'].forEach(id => $(id).addEventListener('input', updateFlightEstimate));
+
+    renderTargetList();
     updateReadout();
+    document.querySelectorAll('[data-mode]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === 'ground')));
+    $('droneLookupBtn').disabled = $('customDrone').checked;
   })();
   </script>
 </body>

@@ -1,10 +1,11 @@
-# Changelog
+# B-Time 0.5 · Bus API integration layer
 
-## 0.3 · GitHub preparation review
-- Confirmed JavaScript parses without syntax errors.
-- Confirmed all directly referenced DOM IDs exist and are unique.
-- Added a separate public `config.js` for non-secret backend and map-provider URLs.
-- Updated the default OpenStreetMap tile endpoint to the documented canonical URL.
-- Added a per-browser place-search cooldown and coordinate validation.
-- Improved custom-drone toggle refresh and drone lookup response validation.
-- Kept all bus passage predictions and battery-safety verdicts unavailable until reliable data and complete calculations are connected.
+- Added bus route search UI and backend route selection flow.
+- Added live vehicle marker rendering with coordinate and freshness checks.
+- Added 30-second refresh while the page is visible and a route is selected.
+- Added passage prediction request flow for an arbitrary map coordinate.
+- Added full-day passage windows with explicit GPS / historical-speed / headway labels.
+- Kept all live results disabled until a trusted backend is configured. No sample bus times or positions are fabricated.
+- Added API request validation and clear error states.
+
+This is a frontend integration layer. A backend must still implement the documented endpoints and securely store official API keys.
